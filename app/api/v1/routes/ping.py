@@ -1,4 +1,4 @@
-from routes import v1_router
+from .router import v1_router
 
 
 @v1_router.api_route("/ping", tags=["ping"])

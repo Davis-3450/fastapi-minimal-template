@@ -1,3 +1,4 @@
-from fastapi import APIRouter
+from .ping import ping
+from .router import v1_router
 
-v1_router = APIRouter(prefix="/v1")
+__all__ = ["ping", "v1_router"]
